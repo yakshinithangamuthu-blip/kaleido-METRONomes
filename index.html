@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaleido Metronome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="game-container">
+
+        <header>
+            <h1>✦ KALEIDO METRONOME ✦</h1>
+            <p>Restore the rhythm. Escape the fractured glass.</p>
+        </header>
+
+        <div id="hud">
+            <span id="level">LEVEL 1</span>
+            <span id="bpm">BPM: 60</span>
+            <span id="sync">SYNC: 0%</span>
+            <span id="beat">BEAT: ●</span>
+        </div>
+
+        <canvas id="gameCanvas" width="1000" height="600"></canvas>
+
+        <div id="controls">
+            <button id="startBtn">START GAME</button>
+            <button id="pauseBtn">PAUSE</button>
+            <button id="restartBtn">RESTART</button>
+            <button id="soundBtn">SOUND: ON</button>
+        </div>
+
+        <div id="message">
+            Use A/D or Arrow Keys to move.
+            SPACE to jump. Drag shards to synchronize platforms.
+        </div>
+
+        <div id="overlay">
+            <h2 id="overlayTitle">KALEIDO METRONOME</h2>
+            <p id="overlayText">
+                Align the glowing shards and escape the collapsing glass world.
+            </p>
+            <button id="overlayBtn">PLAY</button>
+        </div>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
